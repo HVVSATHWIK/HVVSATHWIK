@@ -1,6 +1,6 @@
 <a href="https://veerhari.vercel.app/"><img src="images/fight.svg" width="100%" alt="Hi, I'm Veer. I learn AI by building it. Two robots box in a ring: Curiosity, in blue, knocks out Hard problem, in red."></a>
 
-I'm a final-year AI undergraduate at Amrita Vishwa Vidyapeetham in India. When I get curious about how something works, I build a small version to find out.
+I'm a final year AI undergraduate in India. When I get curious about how something works, I build a small version to find out.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-walk_around_my_island-2f6bf2?style=for-the-badge)](https://veerhari.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-veerhari-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/veerhari/)
@@ -8,9 +8,9 @@ I'm a final-year AI undergraduate at Amrita Vishwa Vidyapeetham in India. When I
 
 ## Things I've built
 
-<a href="https://rl-playground-gamma.vercel.app/"><img src="images/robo-dojo.svg" width="100%" alt="Robo-Dojo. Robots learn to box from scratch. Train one, then fight it yourself."></a>
+<a href="https://rl-playground-gamma.vercel.app/"><img src="images/robo-dojo.svg" width="100%" alt="Robo Dojo. Robots learn to box from scratch. Train one, then fight it yourself."></a>
 
-[**Play it**](https://rl-playground-gamma.vercel.app/) or [read the code](https://github.com/HVVSATHWIK/RL-Playground). Deep Q-learning with no machine learning library. Team project.
+[**Play it**](https://rl-playground-gamma.vercel.app/) or [read the code](https://github.com/HVVSATHWIK/RL-Playground). Deep Q learning with no machine learning library. Team project.
 
 <a href="https://agri-resolve-ai.vercel.app/"><img src="images/agriresolve.svg" width="100%" alt="AgriResolve AI. Two AI agents argue over a leaf. A third one decides."></a>
 
@@ -47,8 +47,8 @@ I'm a final-year AI undergraduate at Amrita Vishwa Vidyapeetham in India. When I
 
 - Exploring new fields through Kaggle: AI agent security, quantum circuits, even American football
 - Interned in AI at Stefanini India in summer 2026
-- Part-time research consultant on WorldQuant BRAIN, on the side
-- Free to work full-time from January 2027
+- Part time research consultant on WorldQuant BRAIN, on the side
+- Free to work full time from January 2027
 
 <details>
 <summary><b>Certifications</b></summary>
