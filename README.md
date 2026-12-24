@@ -1,6 +1,6 @@
 <a href="https://veerhari.vercel.app/"><img src="images/fight.svg" width="100%" alt="Hi, I'm Veer. I learn AI by building it. Two robots box in a ring: Curiosity, in blue, knocks out Hard problem, in red."></a>
 
-I'm a CS AI student in India. When I get curious about how something works, I build a small version to find out.
+I'm an AI engineer in India. When I get curious about how something works, I build a small version to find out.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-walk_around_my_island-2f6bf2?style=for-the-badge)](https://veerhari.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-veerhari-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/veerhari/)
